@@ -3,106 +3,209 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FAQ</title>
+    <title>FAQ — Apertix</title>
+    <meta name="description" content="Answers to common questions about Apertix, SnapPress and SnapRename: formats, metadata, privacy and support.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="theme-color" content="#121316">
 
     <link rel="stylesheet" href="../styles/output.css">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-
-    <link rel="shortcut icon" href="../assets/favicon.png" type="image/x-icon">
+    <link rel="icon" href="../assets/favicon.png" type="image/png">
 </head>
 <body>
-    <header class="sticky top-0 z-50 border-b border-line bg-bg/85 backdrop-blur-md">
-        <div class="wrap flex flex-col items-center gap-1 py-3 lg:h-[84px] lg:flex-row lg:justify-between lg:gap-8 lg:py-0">
-            <a href="../index.html"><img src="../assets/logo.png" alt="Apertix Logo" class="block h-16 w-auto lg:h-[110px]"></a>
-            <nav class="max-w-full overflow-x-auto">
-                <ul class="flex items-center gap-5 whitespace-nowrap text-sm lg:gap-7">
-                    <li><a class="nav-link" href="snappress.html">SnapPress</a></li>
-                    <li><a class="nav-link" href="snaprename.html">SnapRename</a></li>
-                    <li><a class="nav-link" href="roadmap.html">Roadmap</a></li>
-                    <li><a class="nav-link" href="FAQ.html">FAQ</a></li>
-                    <li class="h-4 w-px bg-line" aria-hidden="true"></li>
-                    <li><a class="nav-link" href="https://ko-fi.com/sebian1221" target="_blank">Ko-fi</a></li>
-                    <li><a class="nav-link" href="https://github.com/Sebian12" target="_blank">GitHub</a></li>
-                    <li><a class="btn btn-primary !px-4 !py-2 !text-sm" href="download.html">Download</a></li>
-                </ul>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="../index.html">
+                <img class="brand-mark" src="../assets/favicon.png" alt="" width="32" height="32">
+                <span class="brand-text">Apertix<span class="brand-sub">Snap suite</span></span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                <a class="nav-link" href="snappress.html">SnapPress</a>
+                <a class="nav-link" href="snaprename.html">SnapRename</a>
+                <a class="nav-link" href="roadmap.html">Roadmap</a>
+                <a class="nav-link" href="FAQ.html">FAQ</a>
+                <a class="nav-link" href="about.html">About</a>
+                <span class="nav-divider" aria-hidden="true"></span>
+                <a class="nav-link" href="https://github.com/Sebian12" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn btn-primary btn-sm nav-cta" href="download.html">Download</a>
             </nav>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
     <main>
         <section class="page-hero">
             <div class="wrap">
-                <span class="eyebrow">APERTIX · SUPPORT</span>
-                <h1 class="page-title">FAQ</h1>
-                <p class="page-lead">Answers to common questions about Apertix, SnapPress and SnapRename.</p>
+                <h1 class="page-title">Frequently asked questions</h1>
+                <p class="page-lead">The short answers about privacy, formats, metadata and what is coming next. Still stuck? Opening an issue is the fastest route.</p>
             </div>
         </section>
 
-        <section class="pt-16 pb-24">
-            <div class="mx-auto flex max-w-[860px] flex-col gap-3.5 px-5">
-                <details class="card disclosure">
-                    <summary class="flex items-center justify-between px-6 py-5 text-xl font-semibold tracking-tight">Apertix</summary>
-                    <div class="faq-content px-6 pb-6">
-                        <h3>What is Apertix?</h3>
-                        <p>Apertix is an ecosystem of applications designed to simplify photography workflows.</p>
-                        <h3>Is Apertix open source?</h3>
-                        <p>Yes. All Apertix projects are open source and available on GitHub.</p>
-                        <h3>How can I support Apertix?</h3>
-                        <p>You can support the project through donations or by contributing to the development.</p>
-                        <h3>How can I report an error or suggest new function?</h3>
-                        <p>To report an error you can create issue on GitHub, same with suggesting new function</p>
-                        <h3>Which project are currently in development?</h3>
-                        <p>Currently I'm focusing on SnapPress and SnapRename</p>
+        <section class="section" style="border-top: 0">
+            <div class="wrap" style="max-width: 880px">
+                <div class="section-head">
+                    <h2 class="section-title">The project</h2>
+                </div>
+
+                <details class="disclosure" open>
+                    <summary>What is Apertix?</summary>
+                    <div class="disclosure-body">
+                        <p>Apertix is an ecosystem of small applications that simplify photo workflows — compressing and renaming images without sending them to a server.</p>
                     </div>
                 </details>
 
-                <details class="card disclosure">
-                    <summary class="flex items-center justify-between px-6 py-5 text-xl font-semibold tracking-tight">SnapPress</summary>
-                    <div class="faq-content px-6 pb-6">
-                        <h3>What is SnapPress?</h3>
-                        <p>SnapPress compresses images while preserving their visual quality.</p>
-                        <h3>Does SnapPress work offline?</h3>
-                        <p>Yes. Every image is processed locally on your computer.</p>
-                        <h3>Are my images uploaded?</h3>
-                        <p>No. Your files never leave your device.</p>
-                        <h3>Which formats does SnapPress support?</h3>
-                        <p>SnapPress support: JPG, PNG, AVIF and WebP</p>
-                        <h3>Does SnapPress remove EXIF metadata?</h3>
-                        <p>Yes. By default SnapPress remove EXIF metadata. However you can enable EXIF metadata preservation, now supported in all supported formats</p>
-                        <h3>Can I use SnapPress on mobile?</h3>
-                        <p>No. You can't use SnapPress on mobile. Currently SnapPress is available only on Windows (native), Linux and macOS</p>
-                        <h3>How often are updates released?</h3>
-                        <p>SnapPress offer major release at least once a week.</p>
+                <details class="disclosure">
+                    <summary>Is Apertix open source?</summary>
+                    <div class="disclosure-body">
+                        <p>Yes. SnapPress is published on GitHub under the MIT License, so you can read the code, build it yourself or fork it.</p>
                     </div>
                 </details>
 
-                <details class="card disclosure">
-                    <summary class="flex items-center justify-between px-6 py-5 text-xl font-semibold tracking-tight">SnapRename</summary>
-                    <div class="faq-content px-6 pb-6">
-                        <h3>What is SnapRename?</h3>
-                        <p>SnapRename allows you to rename hundreds of files in seconds.</p>
-                        <h3>Can I rename multiple files?</h3>
-                        <p>Yes. Batch renaming is one of its main features.</p>
+                <details class="disclosure">
+                    <summary>Which projects are released?</summary>
+                    <div class="disclosure-body">
+                        <p>SnapPress is released and maintained. SnapRename development is paused, so no build is available yet. The roadmap covers planned SnapPress releases.</p>
                     </div>
                 </details>
+
+                <details class="disclosure">
+                    <summary>How can I report a bug or request a feature?</summary>
+                    <div class="disclosure-body">
+                        <p>Open an issue on GitHub. Include the version you are running, your operating system and the steps that trigger the problem — that is usually enough to reproduce it.</p>
+                    </div>
+                </details>
+
+                <details class="disclosure">
+                    <summary>How can I support Apertix?</summary>
+                    <div class="disclosure-body">
+                        <p>The simplest ways are a donation on Ko-fi, reporting bugs with useful detail, or contributing code and documentation on GitHub.</p>
+                    </div>
+                </details>
+
+                <div class="section-head" style="margin-top: 3rem">
+                    <h2 class="section-title">Compression</h2>
+                </div>
+
+                <details class="disclosure">
+                    <summary>What does SnapPress do?</summary>
+                    <div class="disclosure-body">
+                        <p>It compresses images while keeping the visual quality high, so photos take less space and upload faster without looking degraded.</p>
+                    </div>
+                </details>
+
+                <details class="disclosure">
+                    <summary>Does SnapPress work offline?</summary>
+                    <div class="disclosure-body">
+                        <p>Yes. Images are processed locally and never uploaded. The app contacts GitHub only to check for a newer release, so everything else works without a connection.</p>
+                    </div>
+                </details>
+
+                <details class="disclosure">
+                    <summary>Are my images uploaded anywhere?</summary>
+                    <div class="disclosure-body">
+                        <p>No. Files never leave your device, and there is no account or cloud storage involved.</p>
+                    </div>
+                </details>
+
+                <details class="disclosure">
+                    <summary>Which formats are supported?</summary>
+                    <div class="disclosure-body">
+                        <p>SnapPress reads and writes JPG, PNG, AVIF and WebP.</p>
+                    </div>
+                </details>
+
+                <details class="disclosure">
+                    <summary>Does SnapPress remove EXIF metadata?</summary>
+                    <div class="disclosure-body">
+                        <p>By default the metadata is dropped. Turn on “Preserve EXIF metadata” to keep it; while it is on, GPS, camera details, dates, author and software can each be removed separately.</p>
+                    </div>
+                </details>
+
+                <details class="disclosure">
+                    <summary>Can I use SnapPress on my phone?</summary>
+                    <div class="disclosure-body">
+                        <p>There is no mobile app yet. SnapPress runs on Windows, on Linux from source, and as a web demo in the browser.</p>
+                    </div>
+                </details>
+
+                <details class="disclosure">
+                    <summary>How often are updates released?</summary>
+                    <div class="disclosure-body">
+                        <p>There is no fixed schedule: a release ships when a feature is ready. SnapPress checks GitHub for the latest release when it starts.</p>
+                    </div>
+                </details>
+
+                <div class="section-head" style="margin-top: 3rem">
+                    <h2 class="section-title">Renaming</h2>
+                </div>
+
+                <details class="disclosure">
+                    <summary>What is SnapRename?</summary>
+                    <div class="disclosure-body">
+                        <p>SnapRename is the batch-renaming project for the Apertix suite. Development is currently paused.</p>
+                    </div>
+                </details>
+
+                <details class="disclosure">
+                    <summary>Can I rename multiple files at once?</summary>
+                    <div class="disclosure-body">
+                        <p>Not yet — there is no SnapRename build. Applying one rule to many files at once is the feature it is planned around.</p>
+                    </div>
+                </details>
+
+                <details class="disclosure">
+                    <summary>When will SnapRename be available?</summary>
+                    <div class="disclosure-body">
+                        <p>No date is set. Development is paused, so there is no estimate; the SnapRename page will change if work resumes.</p>
+                    </div>
+                </details>
+
             </div>
         </section>
     </main>
 
-    <footer class="border-t border-line pt-10 pb-6">
+    <footer class="site-footer">
         <div class="wrap">
-            <div class="flex flex-wrap gap-x-7 gap-y-3 text-sm text-muted">
-                <a class="transition-colors hover:text-ink" href="https://github.com/Sebian12" target="_blank">GitHub</a>
-                <a class="transition-colors hover:text-ink" href="https://ko-fi.com/sebian1221" target="_blank">Support development</a>
-                <a class="transition-colors hover:text-ink" href="about.html">About</a>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="../index.html">
+                        <img class="brand-mark" src="../assets/favicon.png" alt="" width="32" height="32">
+                        <span class="brand-text">Apertix<span class="brand-sub">Snap suite</span></span>
+                    </a>
+                    <p>Open-source tools for photo workflows, built to run locally.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Products</h3>
+                    <a href="snappress.html">SnapPress</a>
+                    <a href="snaprename.html">SnapRename</a>
+                    <a href="snappress-demo.html">Web demo</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <a href="download.html">Downloads</a>
+                    <a href="roadmap.html">Roadmap</a>
+                    <a href="FAQ.html">FAQ</a>
+                    <a href="about.html">About</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Elsewhere</h3>
+                    <a href="https://github.com/Sebian12" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://ko-fi.com/sebian1221" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+                    <a href="https://github.com/Sebian12/SnapPress/issues" target="_blank" rel="noopener noreferrer">Report an issue</a>
+                </div>
             </div>
-            <div class="mt-7 border-t border-line pt-5">
-                <p class="font-mono text-xs text-faint">© 2026 Apertix. Open source under the MIT License.</p>
+
+            <div class="footer-bottom">
+                <p>© 2026 Apertix · Released under the MIT License</p>
             </div>
         </div>
     </footer>
+
+    <script src="../src/main.js"></script>
 </body>
 </html>

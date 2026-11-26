@@ -27,7 +27,7 @@ The website is built using:
 * Tailwind CSS
 * JavaScript
 
-Hosted with **GitHub Pages**.
+Hosted with **GitHub Pages**. Fonts (Inter and JetBrains Mono) are self-hosted from `assets/fonts` under the SIL Open Font License.
 
 ## License
 

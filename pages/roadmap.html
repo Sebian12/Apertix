@@ -3,248 +3,214 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Roadmap</title>
+    <title>Roadmap — Apertix</title>
+    <meta name="description" content="Follow SnapPress development: planned releases from multithreading to Windows Shell integration, CLI mode and job controls.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="theme-color" content="#121316">
 
     <link rel="stylesheet" href="../styles/output.css">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-
-    <link rel="shortcut icon" href="../assets/favicon.png" type="image/x-icon">
+    <link rel="icon" href="../assets/favicon.png" type="image/png">
 </head>
 <body>
-    <header class="sticky top-0 z-50 border-b border-line bg-bg/85 backdrop-blur-md">
-        <div class="wrap flex flex-col items-center gap-1 py-3 lg:h-[84px] lg:flex-row lg:justify-between lg:gap-8 lg:py-0">
-            <a href="https://sebian12.github.io/Apertix/"><img src="../assets/logo.png" alt="Apertix Logo" class="block h-16 w-auto lg:h-[110px]"></a>
-            <nav class="max-w-full overflow-x-auto">
-                <ul class="flex items-center gap-5 whitespace-nowrap text-sm lg:gap-7">
-                    <li><a class="nav-link" href="snappress.html">SnapPress</a></li>
-                    <li><a class="nav-link" href="snaprename.html">SnapRename</a></li>
-                    <li><a class="nav-link" href="roadmap.html">Roadmap</a></li>
-                    <li><a class="nav-link" href="FAQ.html">FAQ</a></li>
-                    <li class="h-4 w-px bg-line" aria-hidden="true"></li>
-                    <li><a class="nav-link" href="https://ko-fi.com/sebian1221" target="_blank">Ko-fi</a></li>
-                    <li><a class="nav-link" href="https://github.com/Sebian12" target="_blank">GitHub</a></li>
-                    <li><a class="btn btn-primary !px-4 !py-2 !text-sm" href="download.html">Download</a></li>
-                </ul>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="../index.html">
+                <img class="brand-mark" src="../assets/favicon.png" alt="" width="32" height="32">
+                <span class="brand-text">Apertix<span class="brand-sub">Snap suite</span></span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                <a class="nav-link" href="snappress.html">SnapPress</a>
+                <a class="nav-link" href="snaprename.html">SnapRename</a>
+                <a class="nav-link" href="roadmap.html">Roadmap</a>
+                <a class="nav-link" href="FAQ.html">FAQ</a>
+                <a class="nav-link" href="about.html">About</a>
+                <span class="nav-divider" aria-hidden="true"></span>
+                <a class="nav-link" href="https://github.com/Sebian12" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn btn-primary btn-sm nav-cta" href="download.html">Download</a>
             </nav>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
     <main>
         <section class="page-hero">
             <div class="wrap">
-                <span class="eyebrow">APERTIX · DEVELOPMENT</span>
-                <h1 class="page-title text-[clamp(3.4rem,9vw,6.5rem)] leading-[0.95] tracking-[-0.05em]">Roadmap</h1>
-                <p class="page-lead">Follow the development of SnapPress, from performance improvements to a more complete image workflow for Windows and Linux.</p>
+                <h1 class="page-title">Roadmap</h1>
+                <p class="page-lead">A focused sequence of small SnapPress releases, each built around one clear feature. The order can change as work moves on.</p>
 
-                <div class="mt-12 grid max-w-[860px] divide-y divide-line overflow-hidden rounded-2xl border border-line bg-surface sm:grid-cols-3 sm:divide-x sm:divide-y-0" aria-label="Roadmap highlights">
-                    <div class="px-5 py-5">
-                        <strong class="meta-k">Release cadence</strong>
-                        <span class="meta-v">Every month</span>
-                    </div>
-                    <div class="px-5 py-5">
-                        <strong class="meta-k">Next release</strong>
-                        <span class="meta-v">v1.14.0 · Sep 26</span>
-                    </div>
-                    <div class="px-5 py-5">
-                        <strong class="meta-k">Roadmap</strong>
-                        <span class="meta-v">September → April 2027</span>
-                    </div>
+                <div class="meta-strip">
+                    <div class="meta-cell"><span class="meta-k">Currently building</span><span class="meta-v">v1.14.0 · Multithreading</span></div>
+                    <div class="meta-cell"><span class="meta-k">Cadence</span><span class="meta-v">Small, frequent releases</span></div>
+                    <div class="meta-cell"><span class="meta-k">Status</span><span class="meta-v">Planned, not committed</span></div>
                 </div>
             </div>
         </section>
 
-        <section class="pt-22 pb-16">
-            <div class="wrap">
-                <div class="mb-16 flex flex-col items-start gap-6 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
-                    <div>
-                        <span class="eyebrow !mb-3">SNAPPRESS</span>
-                        <h2 class="text-[clamp(2.2rem,5vw,3.2rem)] leading-[1.05] font-bold tracking-tight">What's coming next</h2>
+        <section class="section" style="border-top: 0">
+            <div class="wrap" style="max-width: 980px">
+                <div class="section-head-row">
+                    <div class="section-head">
+                        <h2 class="section-title">What is coming next</h2>
+                        <p class="section-lead">Performance first, then tighter integration with the desktop, and finally more control over long jobs.</p>
                     </div>
-                    <p class="max-w-[440px] leading-7 text-faint">A focused sequence of small, useful releases — with the main feature of each version clearly defined.</p>
+                    <a class="card-link" href="https://github.com/Sebian12/SnapPress" target="_blank" rel="noopener noreferrer">Repository
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                    </a>
                 </div>
 
-                <div class="relative max-w-[1000px] pb-4 before:absolute before:inset-y-0 before:left-[18px] before:w-px before:bg-line sm:before:left-[86px]">
-
-                    <!-- September -->
-                    <div class="relative mb-6"><span class="month">September 2026</span></div>
-
-                    <article class="rm-item">
-                        <i class="rm-dot bg-accent"></i>
-                        <div class="rm-date"><b>26</b><small>SEP</small></div>
-                        <div class="card rm-card border-accent/40">
-                            <div class="rm-top"><span class="badge">v1.14.0</span><span class="badge text-accent">Working on</span></div>
+                <div class="roadmap-group">
+                    <div class="roadmap-grid">
+                        <article class="card rm-card is-next">
+                            <div class="rm-top"><span class="tag">v1.14.0</span><span class="status is-live">In progress</span></div>
                             <h3>Multithreading</h3>
-                            <p>Improve batch-processing performance by processing multiple images concurrently.</p>
-                            <div class="tags"><span>Performance</span><span>Batch processing</span></div>
-                        </div>
-                    </article>
+                            <p>Improve batch-processing performance by compressing multiple images concurrently.</p>
+                            <div class="tag-row"><span class="tag">Performance</span><span class="tag">Batch processing</span></div>
+                        </article>
+                    </div>
+                </div>
 
-                    <!-- October -->
-                    <div class="relative mt-12 mb-6"><span class="month">October 2026</span></div>
+                <div class="roadmap-group">
+                    <div class="roadmap-grid">
+                        <article class="card rm-card">
+                            <div class="rm-top"><span class="tag">v1.15.0</span><span class="status">Planned</span></div>
+                            <h3>Windows Shell integration</h3>
+                            <p>Compress images straight from Windows Explorer using the context menu.</p>
+                            <div class="tag-row"><span class="tag">Windows</span><span class="tag">Explorer</span></div>
+                        </article>
+                    </div>
+                </div>
 
-                    <article class="rm-item">
-                        <i class="rm-dot"></i>
-                        <div class="rm-date"><b>17</b><small>OCT</small></div>
-                        <div class="card rm-card">
-                            <div class="rm-top"><span class="badge">v1.15.0</span><span class="badge text-muted">Planned</span></div>
-                            <h3>Windows Shell Integration</h3>
-                            <p>Compress images directly from Windows Explorer using the context menu.</p>
-                            <div class="tags"><span>Windows</span><span>Explorer</span></div>
-                        </div>
-                    </article>
+                <div class="roadmap-group">
+                    <div class="roadmap-grid">
+                        <article class="card rm-card">
+                            <div class="rm-top"><span class="tag">v1.16.0</span><span class="status">Planned</span></div>
+                            <h3>Drag &amp; drop</h3>
+                            <p>Load files and folders faster by dragging them into the application window.</p>
+                            <div class="tag-row"><span class="tag">UX</span><span class="tag">Workflow</span></div>
+                        </article>
+                    </div>
+                </div>
 
-                    <!-- November -->
-                    <div class="relative mt-12 mb-6"><span class="month">November 2026</span></div>
-
-                    <article class="rm-item">
-                        <i class="rm-dot"></i>
-                        <div class="rm-date"><b>21</b><small>NOV</small></div>
-                        <div class="card rm-card">
-                            <div class="rm-top"><span class="badge">v1.16.0</span><span class="badge text-muted">Planned</span></div>
-                            <h3>Drag &amp; Drop</h3>
-                            <p>Add a faster way to load files and folders into SnapPress by dragging them into the application.</p>
-                            <div class="tags"><span>UX</span><span>Workflow</span></div>
-                        </div>
-                    </article>
-
-                    <!-- December -->
-                    <div class="relative mt-12 mb-6"><span class="month">December 2026</span></div>
-
-                    <article class="rm-item">
-                        <i class="rm-dot"></i>
-                        <div class="rm-date"><b>19</b><small>DEC</small></div>
-                        <div class="card rm-card">
-                            <div class="rm-top"><span class="badge">v1.17.0</span><span class="badge text-muted">Planned</span></div>
-                            <h3>Quick Actions</h3>
-                            <p>Interact with files directly from the file list — for example, click a filename to open it in the system photo application.</p>
-                            <div class="tags"><span>UX</span><span>File actions</span></div>
-                        </div>
-                    </article>
-
-                    <article class="rm-item">
-                        <i class="rm-dot"></i>
-                        <div class="rm-date"><b>29</b><small>DEC</small></div>
-                        <div class="card rm-card sm:px-5 sm:py-4">
-                            <div class="rm-top"><span class="badge">v1.17.1</span><span class="badge text-muted">Planned</span></div>
-                            <h3>System Notifications</h3>
-                            <p>Notifications for completed tasks, errors, updates and other important events.</p>
-                            <div class="tags"><span>Notifications</span><span>Quality of life</span></div>
-                        </div>
-                    </article>
-
-                    <article class="rm-item">
-                        <i class="rm-dot bg-accent"></i>
-                        <div class="rm-date"><b>30</b><small>DEC</small></div>
-                        <div class="card rm-card border-accent/40 sm:px-5 sm:py-4">
-                            <div class="rm-top"><span class="badge">v1.17.2</span><span class="badge text-muted">Planned</span></div>
-                            <h3>Custom Presets</h3>
+                <div class="roadmap-group">
+                    <div class="roadmap-grid">
+                        <article class="card rm-card">
+                            <div class="rm-top"><span class="tag">v1.17.0</span><span class="status">Planned</span></div>
+                            <h3>Quick actions</h3>
+                            <p>Interact with files from the list itself — for example, open a filename in the system photo app.</p>
+                            <div class="tag-row"><span class="tag">UX</span><span class="tag">File actions</span></div>
+                        </article>
+                        <article class="card rm-card">
+                            <div class="rm-top"><span class="tag">v1.17.1</span><span class="status">Planned</span></div>
+                            <h3>System notifications</h3>
+                            <p>Notifications for finished tasks, errors, updates and other important events.</p>
+                            <div class="tag-row"><span class="tag">Notifications</span><span class="tag">Quality of life</span></div>
+                        </article>
+                        <article class="card rm-card">
+                            <div class="rm-top"><span class="tag">v1.17.2</span><span class="status">Planned</span></div>
+                            <h3>Custom presets</h3>
                             <p>Save your own compression settings and reuse them across future jobs.</p>
-                            <div class="tags"><span>Presets</span><span>Workflow</span></div>
-                        </div>
-                    </article>
+                            <div class="tag-row"><span class="tag">Presets</span><span class="tag">Workflow</span></div>
+                        </article>
+                    </div>
+                </div>
 
-                    <!-- January -->
-                    <div class="relative mt-12 mb-6"><span class="month">January 2027</span></div>
-
-                    <article class="rm-item">
-                        <i class="rm-dot"></i>
-                        <div class="rm-date"><b>9</b><small>JAN</small></div>
-                        <div class="card rm-card">
-                            <div class="rm-top"><span class="badge">v1.18.0</span><span class="badge text-muted">Planned</span></div>
-                            <h3>ZIP Packaging</h3>
+                <div class="roadmap-group">
+                    <div class="roadmap-grid">
+                        <article class="card rm-card">
+                            <div class="rm-top"><span class="tag">v1.18.0</span><span class="status">Planned</span></div>
+                            <h3>ZIP packaging</h3>
                             <p>Package compressed output into ZIP archives for easier sharing and storage.</p>
-                            <div class="tags"><span>Archive</span><span>Sharing</span></div>
-                        </div>
-                    </article>
+                            <div class="tag-row"><span class="tag">Archive</span><span class="tag">Sharing</span></div>
+                        </article>
+                    </div>
+                </div>
 
-                    <!-- February -->
-                    <div class="relative mt-12 mb-6"><span class="month">February 2027</span></div>
-
-                    <article class="rm-item">
-                        <i class="rm-dot"></i>
-                        <div class="rm-date"><b>1</b><small>FEB</small></div>
-                        <div class="card rm-card">
-                            <div class="rm-top"><span class="badge">v1.19.0</span><span class="badge text-muted">Planned</span></div>
-                            <h3>CLI Mode</h3>
+                <div class="roadmap-group">
+                    <div class="roadmap-grid">
+                        <article class="card rm-card">
+                            <div class="rm-top"><span class="tag">v1.19.0</span><span class="status">Planned</span></div>
+                            <h3>CLI mode</h3>
                             <p>Run SnapPress from the command line for scripts, automation and developer workflows.</p>
-                            <div class="tags"><span>CLI</span><span>Automation</span></div>
-                        </div>
-                    </article>
+                            <div class="tag-row"><span class="tag">CLI</span><span class="tag">Automation</span></div>
+                        </article>
+                    </div>
+                </div>
 
-                    <!-- March -->
-                    <div class="relative mt-12 mb-6"><span class="month">March 2027</span></div>
-
-                    <article class="rm-item">
-                        <i class="rm-dot"></i>
-                        <div class="rm-date"><b>6</b><small>MAR</small></div>
-                        <div class="card rm-card">
-                            <div class="rm-top"><span class="badge">v1.20.0</span><span class="badge text-muted">Planned</span></div>
+                <div class="roadmap-group">
+                    <div class="roadmap-grid">
+                        <article class="card rm-card">
+                            <div class="rm-top"><span class="tag">v1.20.0</span><span class="status">Planned</span></div>
                             <h3>Watermarks</h3>
                             <p>Add optional watermarks as part of the image processing workflow.</p>
-                            <div class="tags"><span>Branding</span><span>Workflow</span></div>
-                        </div>
-                    </article>
-
-                    <article class="rm-item">
-                        <i class="rm-dot"></i>
-                        <div class="rm-date"><b>27</b><small>MAR</small></div>
-                        <div class="card rm-card">
-                            <div class="rm-top"><span class="badge">v1.21.0</span><span class="badge text-muted">Planned</span></div>
-                            <h3>Clipboard Integration</h3>
+                            <div class="tag-row"><span class="tag">Branding</span><span class="tag">Workflow</span></div>
+                        </article>
+                        <article class="card rm-card">
+                            <div class="rm-top"><span class="tag">v1.21.0</span><span class="status">Planned</span></div>
+                            <h3>Clipboard integration</h3>
                             <p>Bring clipboard-based image workflows into SnapPress for faster day-to-day use.</p>
-                            <div class="tags"><span>Clipboard</span><span>UX</span></div>
-                        </div>
-                    </article>
-
-                    <!-- April -->
-                    <div class="relative mt-12 mb-6"><span class="month">April 2027</span></div>
-
-                    <article class="rm-item">
-                        <i class="rm-dot bg-accent"></i>
-                        <div class="rm-date"><b>17</b><small>APR</small></div>
-                        <div class="card rm-card border-accent/40">
-                            <div class="rm-top"><span class="badge">v1.22.0</span><span class="badge text-muted">Planned</span></div>
-                            <h3>Pause, Resume &amp; Cancel</h3>
-                            <p>Take control of long-running jobs with the ability to pause, continue or cancel processing.</p>
-                            <div class="tags"><span>Job controls</span><span>Quality of life</span></div>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <section class="pt-16 pb-24">
-            <div class="wrap">
-                <div class="card flex flex-col items-start justify-between gap-8 p-6 sm:px-10 sm:py-10 lg:flex-row lg:items-center lg:gap-12">
-                    <div>
-                        <span class="eyebrow !mb-3">STAY UP TO DATE</span>
-                        <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] leading-[1.1] font-bold tracking-tight">Follow the development</h2>
-                        <p class="mt-3 max-w-[620px] leading-7 text-muted">The roadmap can change as development evolves. Check the repository for the latest releases and changes.</p>
-                    </div>
-                    <div class="flex w-full shrink-0 flex-wrap gap-3 lg:w-auto">
-                        <a class="btn btn-primary max-lg:w-full max-lg:text-center" href="https://github.com/Sebian12/SnapPress" target="_blank" rel="noopener">View on GitHub</a>
-                        <a class="btn btn-secondary max-lg:w-full max-lg:text-center" href="https://ko-fi.com/sebian1221" target="_blank" rel="noopener">Follow on Ko-fi</a>
+                            <div class="tag-row"><span class="tag">Clipboard</span><span class="tag">UX</span></div>
+                        </article>
                     </div>
                 </div>
+
+                <div class="roadmap-group">
+                    <div class="roadmap-grid">
+                        <article class="card rm-card">
+                            <div class="rm-top"><span class="tag">v1.22.0</span><span class="status">Planned</span></div>
+                            <h3>Pause, resume &amp; cancel</h3>
+                            <p>Take control of long jobs with the ability to pause, continue or cancel processing.</p>
+                            <div class="tag-row"><span class="tag">Job controls</span><span class="tag">Quality of life</span></div>
+                        </article>
+                    </div>
+                </div>
+
             </div>
         </section>
     </main>
 
-    <footer class="border-t border-line pt-10 pb-6">
+    <footer class="site-footer">
         <div class="wrap">
-            <div class="flex flex-wrap gap-x-7 gap-y-3 text-sm text-muted">
-                <a class="transition-colors hover:text-ink" href="https://github.com/Sebian12" target="_blank" rel="noopener">GitHub</a>
-                <a class="transition-colors hover:text-ink" href="https://ko-fi.com/sebian1221" target="_blank" rel="noopener">Support development</a>
-                <a class="transition-colors hover:text-ink" href="about.html">About</a>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="../index.html">
+                        <img class="brand-mark" src="../assets/favicon.png" alt="" width="32" height="32">
+                        <span class="brand-text">Apertix<span class="brand-sub">Snap suite</span></span>
+                    </a>
+                    <p>Open-source tools for photo workflows, built to run locally.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Products</h3>
+                    <a href="snappress.html">SnapPress</a>
+                    <a href="snaprename.html">SnapRename</a>
+                    <a href="snappress-demo.html">Web demo</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <a href="download.html">Downloads</a>
+                    <a href="roadmap.html">Roadmap</a>
+                    <a href="FAQ.html">FAQ</a>
+                    <a href="about.html">About</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Elsewhere</h3>
+                    <a href="https://github.com/Sebian12" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://ko-fi.com/sebian1221" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+                    <a href="https://github.com/Sebian12/SnapPress/issues" target="_blank" rel="noopener noreferrer">Report an issue</a>
+                </div>
             </div>
-            <div class="mt-7 border-t border-line pt-5">
-                <p class="font-mono text-xs text-faint">© 2026 Apertix. Open source under the MIT License.</p>
+
+            <div class="footer-bottom">
+                <p>© 2026 Apertix · Released under the MIT License</p>
             </div>
         </div>
     </footer>
+
+    <script src="../src/main.js"></script>
 </body>
 </html>

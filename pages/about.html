@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — Apertix</title>
+    <meta name="description" content="About Apertix: a small, open-source suite of local-first tools for photo workflows, built with HTML, Tailwind CSS and JavaScript.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="theme-color" content="#121316">
+
+    <link rel="stylesheet" href="../styles/output.css">
+
+    <link rel="icon" href="../assets/favicon.png" type="image/png">
+</head>
+<body>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="../index.html">
+                <img class="brand-mark" src="../assets/favicon.png" alt="" width="32" height="32">
+                <span class="brand-text">Apertix<span class="brand-sub">Snap suite</span></span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                <a class="nav-link" href="snappress.html">SnapPress</a>
+                <a class="nav-link" href="snaprename.html">SnapRename</a>
+                <a class="nav-link" href="roadmap.html">Roadmap</a>
+                <a class="nav-link" href="FAQ.html">FAQ</a>
+                <a class="nav-link" href="about.html">About</a>
+                <span class="nav-divider" aria-hidden="true"></span>
+                <a class="nav-link" href="https://github.com/Sebian12" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn btn-primary btn-sm nav-cta" href="download.html">Download</a>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="wrap">
+                <h1 class="page-title">About Apertix</h1>
+                <p class="page-lead">Apertix is a small, open-source software suite for people who work with a lot of images and would rather not hand them to a web service.</p>
+            </div>
+        </section>
+
+        <section class="section" style="border-top: 0">
+            <div class="wrap">
+                <div style="max-width: 42rem">
+                    <div>
+                        <h2 class="section-title">Why the apps run locally</h2>
+                        <p class="section-lead" style="margin-bottom: 1rem">Photo tools should be quick to open, quick to use and honest about what they do with your files.</p>
+                        <p style="color: var(--c-muted); margin-bottom: 0.85rem">That is the rule behind every Apertix app: processing happens on your machine, there is no account, and the source code is public. SnapPress already works this way; SnapRename is meant to follow the same rule, though its development is paused.</p>
+                        <p style="color: var(--c-muted)">The suite stays intentionally small. Instead of one large program that does everything, each app solves a single step of a photo workflow well.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2 class="section-title">What is inside</h2>
+                </div>
+
+                <div class="grid grid-2">
+                    <article class="card plain-card">
+                        <div class="app-card-head" style="margin-bottom: 0.9rem">
+                            <span class="app-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.8"/><path d="m21 15-4.5-4.5L7 21"/></svg></span>
+                            <span class="status is-live">Released</span>
+                        </div>
+                        <h3>SnapPress</h3>
+                        <p>Image compression for Windows, Linux and the browser. Written in Python for the desktop and JavaScript for the web version.</p>
+                        <p class="card-foot">Windows · Linux · Web · Python / JavaScript</p>
+                    </article>
+
+                    <article class="card plain-card">
+                        <div class="app-card-head" style="margin-bottom: 0.9rem">
+                            <span class="app-icon is-warm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h11"/><path d="m11 4 4 3-4 3"/><path d="M20 17H9"/><path d="m13 14-4 3 4 3"/></svg></span>
+                            <span class="status is-warm">Paused</span>
+                        </div>
+                        <h3>SnapRename</h3>
+                        <p>Batch file renaming for Windows, written in C#. Development is paused and there is no build yet.</p>
+                        <p class="card-foot">Windows · C#</p>
+                    </article>
+                </div>
+
+                <p class="notice" style="margin-top: 1.25rem">Android versions of both apps are maintained as separate projects and are not distributed from this site.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="grid grid-2" style="gap: clamp(2rem, 5vw, 4rem); align-items: start">
+                    <div>
+                        <h2 class="section-title">How this site is built</h2>
+                        <p class="section-lead">Static HTML and a single compiled stylesheet, with a little vanilla JavaScript for navigation and the web demo.</p>
+                        <p style="color: var(--c-muted); margin-top: 0.75rem">No framework, no build server, no tracking scripts. The site is generated with Tailwind CSS and hosted on GitHub Pages.</p>
+                        <p style="color: var(--c-muted); margin-top: 0.75rem">Fonts and images are served from this domain, never from a third-party CDN. The web demo runs under a content security policy that forbids network connections, so files you open in it cannot leave the browser.</p>
+                    </div>
+                    <article class="card plain-card">
+                        <h3>Stack</h3>
+                        <ul class="spec-list">
+                            <li><span>Markup</span><b>HTML5</b></li>
+                            <li><span>Styles</span><b>Tailwind CSS</b></li>
+                            <li><span>Behaviour</span><b>Vanilla JavaScript</b></li>
+                            <li><span>Hosting</span><b>GitHub Pages</b></li>
+                            <li><span>License</span><b>MIT</b></li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="../index.html">
+                        <img class="brand-mark" src="../assets/favicon.png" alt="" width="32" height="32">
+                        <span class="brand-text">Apertix<span class="brand-sub">Snap suite</span></span>
+                    </a>
+                    <p>Open-source tools for photo workflows, built to run locally.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Products</h3>
+                    <a href="snappress.html">SnapPress</a>
+                    <a href="snaprename.html">SnapRename</a>
+                    <a href="snappress-demo.html">Web demo</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <a href="download.html">Downloads</a>
+                    <a href="roadmap.html">Roadmap</a>
+                    <a href="FAQ.html">FAQ</a>
+                    <a href="about.html">About</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Elsewhere</h3>
+                    <a href="https://github.com/Sebian12" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://ko-fi.com/sebian1221" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+                    <a href="https://github.com/Sebian12/SnapPress/issues" target="_blank" rel="noopener noreferrer">Report an issue</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Apertix · Released under the MIT License</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../src/main.js"></script>
+</body>
+</html>
